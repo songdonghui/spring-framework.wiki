@@ -5,6 +5,7 @@ mysql本地安装：https://blog.csdn.net/baidu_26315231/article/details/8896355
 搭建SQL集群：https://blog.csdn.net/qq_21153619/article/details/81529880
 
 多实例集群：https://www.jianshu.com/p/51153e6e6722
+多实例主从集群：https://blog.csdn.net/lkr_lkr/article/details/105938257
 主从集群：https://www.jianshu.com/p/c4e0741f44ae
 
 
