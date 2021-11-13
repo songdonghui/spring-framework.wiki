@@ -8,7 +8,7 @@ mysql本地安装：https://blog.csdn.net/baidu_26315231/article/details/8896355
 主从集群：https://www.jianshu.com/p/c4e0741f44ae
 
 
-MySQL Cluster 集群：https://imysql.cn/node/96
+MySQL Cluster 集群：https://imysql.cn/node/96 ,https://www.cnblogs.com/shihaiming/p/6084965.html
 
 
 
